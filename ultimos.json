@@ -1,0 +1,9 @@
+{
+  "actualizado": "2026-12-23",
+  "datos": [
+    {"id": "cac", "valor": "336", "titulo": "locales vacíos en las principales zonas comerciales", "alcance": "Ciudad de Buenos Aires", "periodo": "Septiembre-octubre de 2026", "cambio": "34,9% más que un año antes", "fuente": "Cámara Argentina de Comercio y Servicios", "url": "https://mercado.com.ar/ladrillos-y-proyectos/locales-vacios-en-areas-comerciales-portenas-subieron-349-interanual-en-septiembre-octubre-de-2026"},
+    {"id": "idecba", "valor": "10,7%", "titulo": "de los locales desocupados en 48 ejes comerciales", "alcance": "Ciudad de Buenos Aires", "periodo": "Mayo-agosto de 2026", "cambio": "Era 8,5% un año antes", "fuente": "IDECBA", "url": "https://www.puraciudad.com.ar/la-ocupacion-de-locales-comerciales-cayo-en-la-ciudad-y-alcanzo-su-nivel-mas-bajo-desde-2022/"},
+    {"id": "came-industria", "valor": "−4,7%", "titulo": "producción de las pymes industriales", "alcance": "Todo el país", "periodo": "Octubre de 2026, contra un año antes", "cambio": "Usaron el 56,1% de su capacidad", "fuente": "CAME", "url": "https://www.redcame.org.ar/prensa/574311247/la-produccion-industrial-pyme-bajo-47-en-el-mes-de-octubre"},
+    {"id": "came-ventas", "valor": "−1,2%", "titulo": "ventas minoristas de las pymes", "alcance": "Todo el país", "periodo": "Noviembre de 2026, contra un año antes", "cambio": "", "fuente": "CAME", "url": "https://www.redcame.org.ar/prensa/574311253/las-ventas-minoristas-pyme-bajaron-12-interanual-en-noviembre"}
+  ]
+}
